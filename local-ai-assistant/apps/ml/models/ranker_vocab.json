@@ -1,0 +1,13 @@
+{
+  "action2id": {
+    "close_app": 0,
+    "open_app": 1
+  },
+  "exe2id": {
+    "chrome.exe": 0,
+    "code.exe": 1,
+    "discord.exe": 2,
+    "spotify.exe": 3,
+    "steam.exe": 4
+  }
+}

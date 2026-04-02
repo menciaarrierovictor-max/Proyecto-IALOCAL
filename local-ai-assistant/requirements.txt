@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+pydantic
+psutil
+pywin32; platform_system=="Windows"

@@ -1,0 +1,57 @@
+{
+  "allowed_roots": [
+    "C:\\Users\\Victor\\Desktop",
+    "C:\\Users\\Victor\\Documents",
+    "C:\\Users\\Victor\\Downloads"
+  ],
+  "ask_roots": [
+    "C:\\Users\\Victor",
+    "D:\\"
+  ],
+  "blocked_roots": [
+    "C:\\Windows",
+    "C:\\Program Files",
+    "C:\\Program Files (x86)",
+    "C:\\ProgramData",
+    "C:\\System Volume Information",
+    "C:\\Users\\Victor\\AppData"
+  ],
+  "always_allow_actions": [
+    "list_dir",
+    "read_file",
+    "make_dir",
+    "create_file",
+    "rename_file",
+    "copy_file",
+    "move_file",
+    "organize_folder"
+  ],
+  "ask_actions": [
+    "delete_file",
+    "delete_folder",
+    "overwrite_file",
+    "bulk_move",
+    "bulk_delete",
+    "execute_program",
+    "run_script"
+  ],
+  "always_deny_actions": [
+    "edit_registry",
+    "write_system_dirs",
+    "delete_system_files",
+    "disable_security_tools"
+  ],
+  "protected_names": [
+    ".git",
+    ".venv",
+    "node_modules",
+    "__pycache__"
+  ],
+  "never_touch_extensions": [
+    ".lnk",
+    ".sys",
+    ".dll",
+    ".drv",
+    ".ini"
+  ]
+}

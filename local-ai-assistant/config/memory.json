@@ -1,0 +1,35 @@
+{
+  "preferences": {
+    "organize_by": "file_type",
+    "touch_shortcuts": false,
+    "move_installers": false,
+    "move_text_files": false,
+    "ask_before_unknown_extensions": true,
+    "protected_name_markers": [
+      "[FIJO]",
+      "_IMPORTANTE"
+    ],
+    "ignored_folder_names": [
+      "IMPORTANTE"
+    ]
+  },
+  "learned_rules": {
+    "desktop": {
+      "organize_by": "file_type",
+      "touch_shortcuts": false,
+      "move_installers": false,
+      "move_text_files": false,
+      "ask_before_unknown_extensions": true,
+      "protected_name_markers": [
+        "[FIJO]",
+        "_IMPORTANTE"
+      ],
+      "ignored_folder_names": [
+        "IMPORTANTE"
+      ],
+      "block_extensions": [
+        ".pdf"
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "capabilities": {
+    "system_metrics": "allow",
+    "process_list_names_only": "ask",
+    "active_window_exe_only": "ask",
+    "file_system_access": "deny",
+    "browser_history": "deny",
+    "clipboard": "deny",
+    "microphone": "deny"
+  },
+  "risk_policy": { "R0": "allow", "R1": "ask", "R2": "deny", "R3": "deny" },
+  "denylist_paths": [
+    "C:\\Windows\\",
+    "C:\\Program Files\\",
+    "C:\\Program Files (x86)\\",
+    "C:\\ProgramData\\",
+    "C:\\System Volume Information\\",
+    "C:\\$Recycle.Bin\\",
+    "C:\\Recovery\\",
+    "\\\\?\\GLOBALROOT\\",
+    "C:\\Users\\*\\AppData\\",
+    "C:\\Users\\*\\Documents\\",
+    "C:\\Users\\*\\Desktop\\",
+    "C:\\Users\\*\\Downloads\\",
+    "C:\\Users\\*\\OneDrive\\"
+  ],
+  "allowed_processes": ["chrome.exe", "Code.exe", "Discord.exe", "Spotify.exe", "steam.exe"],
+  "allowed_actions": ["open_app", "close_app", "toggle_focus_assist", "set_power_plan", "set_volume", "set_brightness"],
+  "app_paths": {
+  "steam.exe": "C:\\Program Files (x86)\\Steam\\steam.exe"
+}
+}
